@@ -4,10 +4,10 @@ Horizon Financial Group has issued over 600 personal loans across 2024 and 2025.
 
 Insights and recommendations are provided on the following key areas:
 
-- **Category 1:** 
-- **Category 2:** 
-- **Category 3:** 
-- **Category 4:** 
+- **Default Rate:** What is the overall default rate, and how does it break down by credit score range (e.g., 520–599, 600–649, 650–699, 700–749, 750+)? Which credit score bucket has the highest default rate?
+- **Correlation:** Is there a relationship between a borrower’s debt-to-income (DTI) ratio and the likelihood of defaulting? What DTI threshold would you recommend as a cutoff for loan approval?
+- **Categorisation:** Which loan purposes have the highest default rates, and does the average loan amount differ significantly between defaulted and non-defaulted loans?
+- **Employment Categorisation:** How do employment status and years employed affect default risk? Are borrowers with less than 2 years of employment significantly more likely to default?
 
 The SQL queries used to inspect and clean the data for this analysis can be found here [link].
 
